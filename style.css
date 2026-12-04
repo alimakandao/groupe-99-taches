@@ -34,3 +34,25 @@ h1 {
   border: none;
   cursor: pointer;
 }
+
+#liste-taches {
+  list-style: none;
+  padding: 0;
+}
+
+.tache {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.terminee {
+  text-decoration: line-through;
+  color: #888;
+  cursor: pointer;
+}
+
+#compteur {
+  color: #555;
+  font-size: 14px;
+}
